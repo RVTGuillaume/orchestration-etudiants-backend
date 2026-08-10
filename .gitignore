@@ -1,2 +1,17 @@
-﻿node_modules/
+﻿# Node
+node_modules/
 .env
+dist/
+build/
+
+# Flutter
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.packages
+app/pubspec.lock
+
+# Système
+.DS_Store
+Thumbs.db
+*.log
